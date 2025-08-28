@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="game.css">
+    <title>Memory Card Game</title>
+</head>
+<body>
+    <header>
+        <h1>FRUITS CRUSH</h1>
+        <p>Flip cards to find matching fruit</p>
+    </header>
+    
+    <div class="game-info">
+        <div class="info-box">
+            <div class="info-label">Time</div>
+            <div class="info-value" id="timer">0s</div>
+        </div>
+        <div class="info-box">
+            <div class="info-label">Moves</div>
+            <div class="info-value" id="moves">0</div>
+        </div>
+        <div class="info-box">
+            <div class="info-label">fruit Found</div>
+            <div class="info-value" id="pairs">0/8</div>
+        </div>
+    </div>
+    
+    <div class="game-board" id="game-board"></div>
+    
+    <div class="controls">
+        <button id="reset-btn">New Game</button>
+    </div>
+    
+    <div class="win-message" id="win-message">
+        <h2>Congratulations!</h2>
+        <p>You found all pairs in <span id="final-time">0</span> seconds with <span id="final-moves">0</span> moves!</p>
+        <button id="play-again">Play Again</button>
+    </div>
+
+    
+        
+    <script src="game.js"></script>
+</body>
+</html>
